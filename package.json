@@ -24,7 +24,7 @@
 	},
 	"dependencies": {
 		"@companion-module/base": "2.0.4",
-		"es-toolkit": "^1.49.0",
+		"es-toolkit": "^1.53.1",
 		"node-osc": "^11.6.0",
 		"short-uuid": "^5.2.0"
 	},
